@@ -1,4 +1,4 @@
-## 1. Using docker-compose command
+## 1. Using `docker-compose` command
 To stop services without removing them:
 ```
 docker-compose stop
@@ -9,7 +9,7 @@ To stop and remove everything (containers, networks, volumes):
 docker-compose down
 ```
 
-## 2. Using docker command
+## 2. Using `docker` command
 Stop the Existing Container:
 ```
 docker stop mymohes-api
