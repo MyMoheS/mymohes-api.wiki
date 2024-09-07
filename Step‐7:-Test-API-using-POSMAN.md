@@ -10,3 +10,8 @@
     - Select Authorization --> Bearer Token
     - Enter JWT token
     - Click Send (you will see "Assalamualaikum !!!")
+
+## After successful, then inform KPT of the:
+1. API endpoint
+1. username
+1. password 
