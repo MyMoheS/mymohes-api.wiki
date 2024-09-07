@@ -5,7 +5,17 @@ Docker Desktop
 
 Docker Engine (for Server)
 1. https://docs.docker.com/engine/install/
+1. https://docs.docker.com/engine/install/ubuntu/
 
+## Check docker status
+```
+systemctl status docker
+```
+
+## Check docker info
+```
+docker info
+```
 
 ## Check docker version
 
