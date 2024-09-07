@@ -19,3 +19,8 @@ docker --version
 docker-compose --version
 ```
 >Docker Compose version v2.23.0-desktop.1
+
+## Test
+```
+docker run hello-world
+```
