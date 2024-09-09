@@ -5,5 +5,5 @@ Docker adalah platform yang membolehkan sistem aplikasi dipakejkan kepada satu f
 ## Rujukan:
 1. https://www.docker.com/
 1. https://en.wikipedia.org/wiki/Docker_(software)
-1. Panduan Pelaksanaan DevOps dalam Pembangunan Sistem Aplikasi Sektor Awam (Versi Beta)
+1. [Panduan Pelaksanaan DevOps dalam Pembangunan Sistem Aplikasi Sektor Awam (Versi Beta)](https://www.osdec.gov.my/wp-content/uploads/2023/08/PANDUAN_PELAKSANAAN_DEVOPS_SEKTOR_AWAM_BETA.pdf)
 
