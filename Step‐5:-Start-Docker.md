@@ -1,6 +1,10 @@
 Go to the directory which has the `docker-compose.yml`
 ```
 docker-compose up -d
+
+OR
+
+docker-compose -f custom-compose-uum.yml up -d
 ```
 
 ## OR
