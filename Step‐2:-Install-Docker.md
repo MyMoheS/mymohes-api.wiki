@@ -2,6 +2,7 @@
 
 Docker Desktop
 1. https://www.docker.com/products/docker-desktop/
+1. https://docs.docker.com/desktop/install/windows-install/
 
 Docker Engine (for Server)
 1. https://docs.docker.com/engine/install/
