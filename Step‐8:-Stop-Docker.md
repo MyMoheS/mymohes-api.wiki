@@ -2,11 +2,19 @@
 To stop services without removing them:
 ```
 docker-compose stop
+
+OR
+
+docker-compose -f zhamri-rtc-metrics-sqlserver.yml stop
 ```
 
 To stop and remove everything (containers, networks, volumes):
 ```
 docker-compose down
+
+OR
+
+docker-compose -f zhamri-rtc-metrics-sqlserver.yml down
 ```
 
 ## 2. Using `docker` command
