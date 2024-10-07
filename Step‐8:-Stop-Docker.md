@@ -19,3 +19,13 @@ Remove the Existing Container:
 ```
 docker rm mymohes-api
 ```
+
+To stop all running Docker containers
+```
+docker stop $(docker ps -q)
+```
+
+To remove all stopped containers after stopping them
+```
+docker rm $(docker ps -a -q)
+```
